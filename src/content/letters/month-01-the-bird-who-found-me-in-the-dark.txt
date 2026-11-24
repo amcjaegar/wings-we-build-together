@@ -1,0 +1,11 @@
+%% ------------------------------------------------------------------
+%% PAGE 3 - "An Open Letter to the Bird Who Found Me in the Dark"
+%%
+%% Paste the complete letter below this comment block, exactly as written.
+%%   - Leave a blank line between paragraphs.
+%%   - Use *italic* and **bold** if you want emphasis.
+%%   - A line with only --- makes a decorative divider.
+%%   - Lines starting with %% (like these) are ignored.
+%% The book splits long letters across as many pages as needed.
+%% ------------------------------------------------------------------
+
