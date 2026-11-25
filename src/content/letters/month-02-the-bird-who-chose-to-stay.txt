@@ -7,8 +7,14 @@
 %%   - A line with only --- makes a decorative divider.
 %%   - Lines starting with %% (like these) are ignored.
 %%
-%% The final line "Every day. Every time. For the rest of our lives."
-%% is detected automatically and given its special presentation, and the
-%% two paragraphs before it are styled as the closing promise.
+%% Nothing is restyled automatically: the letter looks exactly like month 1.
+%% To give ONE line the big glowing italic look, start it with ">> ".
+%% To end with an exchange of words, use [Cristine] and [Andree] lines.
 %% ------------------------------------------------------------------
 
+%%
+%% OPTIONAL, at the end of the letter:
+%%   >> Every day. Every time. For the rest of our lives.
+%%
+%%   [Cristine] I love you
+%%   [Andree] I love you too

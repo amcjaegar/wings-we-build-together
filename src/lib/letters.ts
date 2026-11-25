@@ -36,8 +36,27 @@ export function parseLetterText(raw: string): AuthorBlock[] {
   for (const chunk of text.split(/\n\s*\n/)) {
     const p = chunk.trim();
     if (!p) continue;
-    if (/^(-{3,}|\*\s?\*\s?\*|\*{3})$/.test(p)) blocks.push({ type: 'divider' });
-    else blocks.push(p);
+    if (/^(-{3,}|\*\s?\*\s?\*|\*{3})$/.test(p)) {
+      blocks.push({ type: 'divider' });
+      continue;
+    }
+    // ">> text" = the big glowing finale line (only the lines YOU mark)
+    if (p.startsWith('>>')) {
+      blocks.push({ type: 'finale', text: p.replace(/^>>\s*/, '').replace(/\n+/g, ' ') });
+      continue;
+    }
+    // "[Cristine] I love you"  -> speech on the left
+    // "[Andree] I love you too" -> speech on the right (any other name goes right)
+    const lines = p.split('\n').map((l) => l.trim()).filter(Boolean);
+    const said = lines.map((l) => /^\[([^\]]+)\]\s*(.+)$/.exec(l));
+    if (said.every(Boolean)) {
+      for (const m of said) {
+        const name = m![1].trim();
+        blocks.push({ type: 'say', side: /^(cristine|crs\.?tn~?)$/i.test(name) ? 'left' : 'right', name, text: m![2].trim() });
+      }
+      continue;
+    }
+    blocks.push(p);
   }
   return blocks;
 }

@@ -1290,3 +1290,55 @@
     padding: 6px 13px 7px;
   }
 }
+
+/* ---------- the exchange of words: Cristine on the left, Andree on the right ---------- */
+
+.b-say {
+  display: flex;
+  margin: 0.55em 0;
+  text-indent: 0;
+}
+.b-say.left {
+  justify-content: flex-start;
+}
+.b-say.right {
+  justify-content: flex-end;
+}
+.say-bubble {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1em;
+  max-width: 76%;
+  padding: 0.5em 0.95em 0.6em;
+  text-align: left;
+  background: rgba(255, 251, 238, 0.7);
+  border: 1px solid rgba(154, 116, 40, 0.55);
+  box-shadow: 0 1px 6px rgba(60, 35, 10, 0.12);
+}
+.b-say.left .say-bubble {
+  border-radius: 0.2em 1.1em 1.1em 1.1em;
+}
+.b-say.right .say-bubble {
+  border-radius: 1.1em 0.2em 1.1em 1.1em;
+  background: rgba(110, 26, 49, 0.07);
+  text-align: right;
+}
+.say-name {
+  font-family: var(--font-display);
+  font-size: 0.55em;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+.say-text {
+  font-family: var(--font-literary);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.22em;
+  line-height: 1.35;
+  color: #34261a;
+  hyphens: none;
+}
+.b-say.right .say-text {
+  color: var(--wine);
+}

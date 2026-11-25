@@ -106,10 +106,8 @@ export const chapters: Chapter[] = [
         ornament: 'star',
         content: letterBlocks(letterSecondMonth, {
           fileHint: 'src/content/letters/month-02-the-bird-who-chose-to-stay.txt',
-          // The last line receives its own grand presentation …
-          finaleLine: 'Every day. Every time. For the rest of our lives.',
-          // … and this many paragraphs before it are styled as "the promise".
-          promiseCount: 2,
+          // Nothing is styled automatically any more: the letter looks exactly like month 1.
+          // To get the big glowing italic effect on a line, start that line with ">> " in the .txt file.
         }),
       },
     ],

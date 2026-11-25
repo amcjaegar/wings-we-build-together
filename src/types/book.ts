@@ -17,6 +17,8 @@ export type AuthorBlock =
   | { type: 'signature'; text: string }
   | { type: 'promise'; text: string }
   | { type: 'finale'; text: string }
+  /** A spoken line, like a message: side 'left' (Cristine) or 'right' (Andree). */
+  | { type: 'say'; side: 'left' | 'right'; name: string; text: string }
   | { type: 'divider' }
   | { type: 'ornament'; kind?: OrnamentKind }
   | { type: 'photo'; src?: string; caption?: string; size?: PhotoSize; hint?: string };
@@ -90,6 +92,7 @@ export interface Chapter {
 export type PBlock =
   | { type: 'kicker' | 'title' | 'subtitle' | 'heading' | 'subheading'; html: string }
   | { type: 'p' | 'pc' | 'center' | 'signature' | 'promise' | 'finale'; html: string; dropCap?: boolean; contNext?: boolean }
+  | { type: 'say'; side: 'left' | 'right'; name: string; html: string }
   | { type: 'divider' }
   | { type: 'ornament'; kind: OrnamentKind }
   | { type: 'photo'; src?: string; caption?: string; size: PhotoSize; hint?: string };

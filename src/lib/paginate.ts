@@ -206,6 +206,8 @@ function authorToFB(b: AuthorBlock, dropCap: boolean): FB {
       return textBlocks(b.text, 'promise');
     case 'finale':
       return { type: 'finale', html: inlineHtml(b.text) };
+    case 'say':
+      return { type: 'say', side: b.side, name: b.name, html: inlineHtml(b.text) };
     case 'heading':
       return { type: 'heading', html: inlineHtml(b.text) };
     case 'subheading':

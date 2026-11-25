@@ -48,6 +48,8 @@ export function blockHtml(b: PBlock): string {
       return `<p class="b-promise${b.contNext ? ' cont-next' : ''}">${b.html}</p>`;
     case 'finale':
       return `<div class="b-finale"><span class="b-finale-orn">${flourishSvg}</span><p>${b.html}</p><span class="b-finale-orn">${flourishSvg}</span></div>`;
+    case 'say':
+      return `<div class="b-say ${b.side}"><div class="say-bubble"><span class="say-name">${escapeHtml(b.name)}</span><span class="say-text">${b.html}</span></div></div>`;
     case 'divider':
       return `<div class="b-divider">${flourishSvg}</div>`;
     case 'ornament':
