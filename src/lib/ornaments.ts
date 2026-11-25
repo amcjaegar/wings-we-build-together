@@ -64,3 +64,27 @@ function starsSvgSmall(): string {
     <path d="M22 10h6M44 10h6" stroke="currentColor" stroke-width=".8" fill="none"/>
   </svg>`;
 }
+
+/** A small hand-drawn flower on a stem, for Cristine's lines. */
+export const flowerSvg = `<svg viewBox="0 0 48 56" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g transform="translate(24 17)">
+    <ellipse cx="0" cy="-8.5" rx="4.6" ry="7.6"/>
+    <ellipse cx="0" cy="-8.5" rx="4.6" ry="7.6" transform="rotate(72)"/>
+    <ellipse cx="0" cy="-8.5" rx="4.6" ry="7.6" transform="rotate(144)"/>
+    <ellipse cx="0" cy="-8.5" rx="4.6" ry="7.6" transform="rotate(216)"/>
+    <ellipse cx="0" cy="-8.5" rx="4.6" ry="7.6" transform="rotate(288)"/>
+    <circle cx="0" cy="0" r="2.6"/>
+  </g>
+  <path d="M24 28c-1 8 1 16-1 26"/>
+  <path d="M23.6 44c-5-1-9-4-10-9 5 0 9 3 10 9z"/>
+  <path d="M23.4 38c4-1 8-4 9-9-5 0-8 4-9 9z"/>
+</svg>`;
+
+/** A quill pen with its nib, for Andree's lines. */
+export const quillSvg = `<svg viewBox="0 0 48 52" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M42 4C28 7 17 18 14 40c5-3 9-7 12-12 4-1 8-4 10-8-2 1-5 1-7 0 3-2 6-6 8-14z"/>
+  <path d="M13 43c3-8 8-15 18-24"/>
+  <path d="M22 31c2 0 4-.6 6-2M18 36c2 0 5-1 7-3"/>
+  <path d="M14 40l-4 8 6-3"/>
+  <path d="M10 48l-1.5 2.5"/>
+</svg>`;

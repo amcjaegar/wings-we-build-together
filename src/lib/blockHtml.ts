@@ -1,7 +1,7 @@
 import type { PBlock } from '../types/book';
 import { asset } from './assets';
 import { escapeHtml } from './inline';
-import { featherSvg, flourishSvg, ornamentByKind } from './ornaments';
+import { featherSvg, flourishSvg, flowerSvg, ornamentByKind, quillSvg } from './ornaments';
 
 /**
  * Renders paginated blocks to an HTML string.
@@ -49,7 +49,7 @@ export function blockHtml(b: PBlock): string {
     case 'finale':
       return `<div class="b-finale"><span class="b-finale-orn">${flourishSvg}</span><p>${b.html}</p><span class="b-finale-orn">${flourishSvg}</span></div>`;
     case 'say':
-      return `<div class="b-say ${b.side}"><div class="say-bubble"><span class="say-name">${escapeHtml(b.name)}</span><span class="say-text">${b.html}</span></div></div>`;
+      return `<div class="b-say ${b.side}"><div class="say-bubble"><span class="say-name">${escapeHtml(b.name)}</span><span class="say-text">${b.html}</span><div class="say-rule"><span class="say-icon">${b.side === 'left' ? flowerSvg : quillSvg}</span><i></i></div></div></div>`;
     case 'divider':
       return `<div class="b-divider">${flourishSvg}</div>`;
     case 'ornament':
