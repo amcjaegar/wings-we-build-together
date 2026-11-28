@@ -18,7 +18,7 @@ export function Bookmark({ x, y, label, delayMs }: Props) {
       <svg className="ribbon" viewBox="0 0 44 172" width="40" height="156" aria-hidden="true">
         <defs>
           <linearGradient id="ribbonFill" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stopColor="#5e1228" />
+            <stop offset="0" stopColor="#be4568" />
             <stop offset="0.45" stopColor="#8e2342" />
             <stop offset="1" stopColor="#4f0f22" />
           </linearGradient>

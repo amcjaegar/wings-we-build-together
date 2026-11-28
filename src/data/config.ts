@@ -7,9 +7,9 @@ import type { BookConfig } from '../types/book';
  */
 export const bookConfig: BookConfig = {
   title: 'The Wings We Build Together',
-  author: 'Written by Andree,\nfor Cristine.',
+  author: 'Written by Andree\nfor Cristine.',
   coverMessage:
-    'Some stories are written by fate.\nOurs is written by two hearts that chose to stay.',
+    'a collection of words\nwritten for her as each month passed.',
 
   // Drop your real photo at public/assets/images/cover-photo.jpg.
   // Until it exists, the placeholder is shown.
@@ -24,8 +24,8 @@ export const bookConfig: BookConfig = {
 
   // Shown after the book closes.
   reveal: {
-    title: 'HAPPY MONTHSARRY!!',
-    message: ['Another chapter written.', 'A thousand more memories waiting to be made.'],
+    title: 'Happy 1st Monthsarry Mylove Cristine!!!',
+    message: ['Another chapter written.', 'A thousand more memories waiting to be made with you my love!.','I LOVE YOU','11/29/2026'],
   },
 
   // Missing files are fine: soft synthesized sounds and music take over.

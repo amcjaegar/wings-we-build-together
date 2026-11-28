@@ -51,7 +51,7 @@ export const chapters: Chapter[] = [
         title: 'The Wings We Build Together',
         ornament: 'star',
         content: [
-          { type: 'center', text: '*For my Crs.tn~*' },
+          { type: 'center', text: '*For my Cristine*' },
           'To the soul who found me when I had forgotten what it meant to feel alive.',
           'You came into my world with wounded wings, carrying stories of pain I could never fully understand. I never imagined that the little bird I once wished to protect would become the woman I would want to spend my life with.',
           'This book is for you.',
@@ -60,9 +60,9 @@ export const chapters: Chapter[] = [
           'I cannot promise that every page of our story will be perfect. But I hope that, through every month, every letter, and every season, we continue choosing one another.',
           'Because perhaps love was never about finding someone who could fly without falling.',
           'Perhaps it was about finding someone with whom we could build our wings again.',
-          { type: 'signature', text: '**With all my love,**\n*Your Andrii~*' },
+          { type: 'signature', text: '**With all my love**\n*Your Andree*' },
           { type: 'divider' },
-          { type: 'center', text: '*Written by Andree,*\n*for Cristine.*' },
+          { type: 'center', text: '*Written by Andree*\n*for Cristine.*' },
         ],
       },
     ],
@@ -73,9 +73,9 @@ export const chapters: Chapter[] = [
    * ------------------------------------------------------------- */
   {
     id: 'month-01',
-    label: 'The First Month',
+    label: 'The Beginning',
     month: 1,
-    date: '2026-10-24',
+    date: '2026-11-08',
     pages: [
       {
         type: 'text',
@@ -94,9 +94,9 @@ export const chapters: Chapter[] = [
    * ------------------------------------------------------------- */
   {
     id: 'month-02',
-    label: 'The Second Month',
+    label: 'The First Month',
     month: 2,
-    date: '2026-11-24',
+    date: '2026-11-29',
     pages: [
       {
         type: 'text',
@@ -106,8 +106,6 @@ export const chapters: Chapter[] = [
         ornament: 'star',
         content: letterBlocks(letterSecondMonth, {
           fileHint: 'src/content/letters/month-02-the-bird-who-chose-to-stay.txt',
-          // Nothing is styled automatically any more: the letter looks exactly like month 1.
-          // To get the big glowing italic effect on a line, start that line with ">> " in the .txt file.
         }),
       },
     ],
